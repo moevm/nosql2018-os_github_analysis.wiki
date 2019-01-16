@@ -1,0 +1,1 @@
+[ссылочка на screencast](https://youtu.be/0QZ7-GTrZg0)
